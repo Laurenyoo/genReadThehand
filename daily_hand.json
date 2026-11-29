@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T06:00:49",
+  "date": "2026-11-29T05:17:26",
   "hand": {
     "title": "Daily Hand",
     "events": [
@@ -9,110 +9,110 @@
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 Jack, Ace, 7. Your opponent checked. You bet. <strong>Your opponent called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 Queen, Jack, Ace. You bet. <strong>Your opponent raised you back.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 6. Both players checked."
+        "text": "<strong>Turn</strong> \u2014 2. Your opponent bet out. <strong>You called.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 5. Your opponent <strong>led out with a bet.</strong>"
+        "text": "<strong>River</strong> \u2014 Ace. Your opponent <strong>shoved all-in without hesitation.</strong>"
       }
     ],
     "yourCards": [
       [
-        "J",
-        "h"
-      ],
-      [
-        "9",
-        "h"
-      ]
-    ],
-    "community": [
-      [
-        "J",
-        "d"
-      ],
-      [
-        "A",
-        "h"
+        "K",
+        "s"
       ],
       [
         "7",
         "d"
-      ],
+      ]
+    ],
+    "community": [
       [
-        "6",
+        "Q",
         "d"
       ],
       [
-        "5",
+        "J",
+        "h"
+      ],
+      [
+        "A",
         "s"
+      ],
+      [
+        "2",
+        "c"
+      ],
+      [
+        "A",
+        "d"
       ]
     ],
-    "correct": 1,
+    "correct": 3,
     "choices": [
       {
-        "label": "2 7",
-        "cards": [
-          [
-            "2",
-            "d"
-          ],
-          [
-            "7",
-            "c"
-          ]
-        ]
-      },
-      {
-        "label": "7 3",
-        "cards": [
-          [
-            "7",
-            "s"
-          ],
-          [
-            "3",
-            "s"
-          ]
-        ]
-      },
-      {
-        "label": "10 4",
-        "cards": [
-          [
-            "T",
-            "d"
-          ],
-          [
-            "4",
-            "d"
-          ]
-        ]
-      },
-      {
-        "label": "K Q",
+        "label": "K 10",
         "cards": [
           [
             "K",
             "d"
           ],
           [
-            "Q",
+            "T",
             "c"
+          ]
+        ]
+      },
+      {
+        "label": "3 4",
+        "cards": [
+          [
+            "3",
+            "c"
+          ],
+          [
+            "4",
+            "h"
+          ]
+        ]
+      },
+      {
+        "label": "K 2",
+        "cards": [
+          [
+            "K",
+            "c"
+          ],
+          [
+            "2",
+            "s"
+          ]
+        ]
+      },
+      {
+        "label": "7 A",
+        "cards": [
+          [
+            "7",
+            "h"
+          ],
+          [
+            "A",
+            "h"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "2 7 plays similarly, but the correct hand pairs a specific board card that 2 7 doesn't. Look at which hole card ranks actually appear on the board.",
-      null,
-      "10 4 makes a flush here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "With only high card, K Q wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward."
+      "K 10 makes a straight here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      "3 4 has little reason to lead the river here \u2014 one pair can't comfortably go for value after calling two streets.",
+      "K 2 has little reason to lead the river here \u2014 two pair can't comfortably go for value after calling two streets.",
+      null
     ],
-    "explanation": "<strong>Answer: 7 3</strong><br><br>Your opponent flopped a pair but played it passively \u2014 calling the flop and checking the turn \u2014 before leading the river to extract thin value. The check-call-check-lead line is a tell for a medium-strength made hand."
+    "explanation": "<strong>Answer: 7 A</strong><br><br>Your opponent flopped three of a kind and raised the flop immediately to build the pot. Sets are too strong to slow-play \u2014 they pushed their advantage on every street."
   }
 }
