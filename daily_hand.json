@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03T23:26:38",
+  "date": "2026-12-04T12:41:25",
   "hand": {
     "title": "Daily Hand",
     "events": [
@@ -9,57 +9,70 @@
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 5, Ace, Jack. You bet. <strong>Your opponent called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 Queen, 4, 2. You bet. <strong>Your opponent called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 3. You bet. <strong>Your opponent called again.</strong>"
+        "text": "<strong>Turn</strong> \u2014 2. You checked. <strong>Your opponent bet \u2014 bigger than expected.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 Queen. Your opponent <strong>led out with a confident bet.</strong>"
+        "text": "<strong>River</strong> \u2014 8. Your opponent <strong>fired again for value.</strong>"
       }
     ],
     "yourCards": [
       [
-        "5",
-        "s"
-      ],
-      [
         "Q",
         "c"
+      ],
+      [
+        "5",
+        "h"
       ]
     ],
     "community": [
       [
-        "5",
-        "c"
+        "Q",
+        "d"
       ],
       [
-        "A",
-        "c"
+        "4",
+        "d"
       ],
       [
-        "J",
-        "h"
-      ],
-      [
-        "3",
+        "2",
         "s"
       ],
       [
-        "Q",
+        "2",
         "h"
+      ],
+      [
+        "8",
+        "d"
       ]
     ],
-    "correct": 0,
+    "correct": 3,
     "choices": [
       {
-        "label": "Q 6",
+        "label": "10 10",
         "cards": [
           [
-            "Q",
-            "s"
+            "T",
+            "d"
+          ],
+          [
+            "T",
+            "c"
+          ]
+        ]
+      },
+      {
+        "label": "5 6",
+        "cards": [
+          [
+            "5",
+            "d"
           ],
           [
             "6",
@@ -68,51 +81,38 @@
         ]
       },
       {
-        "label": "3 9",
+        "label": "3 J",
         "cards": [
           [
             "3",
-            "h"
-          ],
-          [
-            "9",
-            "h"
-          ]
-        ]
-      },
-      {
-        "label": "5 J",
-        "cards": [
-          [
-            "5",
-            "h"
+            "s"
           ],
           [
             "J",
-            "d"
+            "c"
           ]
         ]
       },
       {
-        "label": "7 9",
+        "label": "8 A",
         "cards": [
           [
-            "7",
-            "d"
+            "8",
+            "h"
           ],
           [
-            "9",
+            "A",
             "s"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      null,
-      "3 9 is close, but the river lead is the tell. The correct hand picked up more on the river than 3 9 would have.",
-      "5 J makes a two pair here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "7 9 has little reason to lead the river here \u2014 high card can't comfortably go for value after calling two streets."
+      "10 10 has similar strength, but look at when the aggression shifted \u2014 the turn card connects with the correct hand in a way it doesn't connect with 10 10.",
+      "5 6 makes a flush here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      "3 J doesn't benefit from the turn card the way the correct hand does. A player holding only one pair wouldn't have the confidence to raise on that street.",
+      null
     ],
-    "explanation": "<strong>Answer: Q 6</strong><br><br>Your opponent called two streets with nothing but overcards, then the river card paired one of their hole cards. The sudden lead on the river \u2014 after calling twice \u2014 is the tell: they finally hit something and went for value."
+    "explanation": "<strong>Answer: 8 A</strong><br><br>Your opponent called the flop with one pair, then picked up two pair on the turn. The sudden aggression on the turn \u2014 after passivity on the flop \u2014 is the tell: they improved and immediately started building the pot."
   }
 }
