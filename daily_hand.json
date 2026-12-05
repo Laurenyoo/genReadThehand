@@ -1,118 +1,118 @@
 {
-  "date": "2026-12-04T12:41:25",
+  "date": "2026-12-05T05:47:53",
   "hand": {
     "title": "Daily Hand",
     "events": [
       {
         "icon": "\ud83d\udcb0",
-        "text": "You raised before the cards were dealt. Your opponent called."
+        "text": "<strong>Your cards \u2014 10, 3.</strong> Your opponent raised before the cards were dealt. You called."
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 Queen, 4, 2. You bet. <strong>Your opponent called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 Queen, 9, 10. Your opponent bet. <strong>You called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 2. You checked. <strong>Your opponent bet \u2014 bigger than expected.</strong>"
+        "text": "<strong>Turn</strong> \u2014 6. <strong>Your opponent bet again \u2014 bigger.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 8. Your opponent <strong>fired again for value.</strong>"
+        "text": "<strong>River</strong> \u2014 Jack. Your opponent <strong>fired a large river bet.</strong>"
       }
     ],
     "yourCards": [
       [
-        "Q",
-        "c"
+        "T",
+        "s"
       ],
       [
-        "5",
+        "3",
         "h"
       ]
     ],
     "community": [
       [
         "Q",
-        "d"
+        "c"
       ],
       [
-        "4",
-        "d"
+        "9",
+        "c"
       ],
       [
-        "2",
-        "s"
-      ],
-      [
-        "2",
+        "T",
         "h"
       ],
       [
-        "8",
-        "d"
+        "6",
+        "h"
+      ],
+      [
+        "J",
+        "s"
       ]
     ],
     "correct": 3,
     "choices": [
       {
-        "label": "10 10",
+        "label": "9 Q",
         "cards": [
           [
-            "T",
-            "d"
+            "9",
+            "h"
           ],
           [
-            "T",
-            "c"
+            "Q",
+            "h"
           ]
         ]
       },
       {
-        "label": "5 6",
+        "label": "J 8",
         "cards": [
           [
-            "5",
+            "J",
             "d"
           ],
           [
-            "6",
-            "d"
+            "8",
+            "s"
           ]
         ]
       },
       {
-        "label": "3 J",
+        "label": "3 6",
         "cards": [
           [
             "3",
             "s"
           ],
           [
-            "J",
-            "c"
+            "6",
+            "s"
           ]
         ]
       },
       {
-        "label": "8 A",
+        "label": "10 Q",
         "cards": [
           [
-            "8",
-            "h"
+            "T",
+            "d"
           ],
           [
-            "A",
+            "Q",
             "s"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "10 10 has similar strength, but look at when the aggression shifted \u2014 the turn card connects with the correct hand in a way it doesn't connect with 10 10.",
-      "5 6 makes a flush here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "3 J doesn't benefit from the turn card the way the correct hand does. A player holding only one pair wouldn't have the confidence to raise on that street.",
+      "9 Q plays similarly, but the correct hand pairs a specific board card that 9 Q doesn't. Look at which hole card ranks actually appear on the board.",
+      "J 8 makes a straight here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      "With only one pair, 3 6 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward.",
       null
     ],
-    "explanation": "<strong>Answer: 8 A</strong><br><br>Your opponent called the flop with one pair, then picked up two pair on the turn. The sudden aggression on the turn \u2014 after passivity on the flop \u2014 is the tell: they improved and immediately started building the pot."
+    "explanation": "<strong>Answer: 10 Q</strong><br><br>Your opponent flopped two pair and bet all three streets with growing sizing. The consistent pressure \u2014 especially the larger turn bet \u2014 signals a hand strong enough to protect but not quite a monster."
   }
 }
