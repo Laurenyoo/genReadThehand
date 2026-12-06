@@ -1,118 +1,118 @@
 {
-  "date": "2026-12-05T05:47:53",
+  "date": "2026-12-06T05:32:00",
   "hand": {
     "title": "Daily Hand",
     "events": [
       {
         "icon": "\ud83d\udcb0",
-        "text": "<strong>Your cards \u2014 10, 3.</strong> Your opponent raised before the cards were dealt. You called."
+        "text": "You raised before the cards were dealt. Your opponent called."
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 Queen, 9, 10. Your opponent bet. <strong>You called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 Jack, 10, King. You bet. <strong>Your opponent called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 6. <strong>Your opponent bet again \u2014 bigger.</strong>"
+        "text": "<strong>Turn</strong> \u2014 7. You bet. <strong>Your opponent called again.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 Jack. Your opponent <strong>fired a large river bet.</strong>"
+        "text": "<strong>River</strong> \u2014 4. Your opponent <strong>led out with a confident bet.</strong>"
       }
     ],
     "yourCards": [
       [
-        "T",
-        "s"
+        "4",
+        "c"
       ],
       [
-        "3",
+        "T",
         "h"
       ]
     ],
     "community": [
       [
-        "Q",
-        "c"
-      ],
-      [
-        "9",
-        "c"
+        "J",
+        "d"
       ],
       [
         "T",
+        "c"
+      ],
+      [
+        "K",
         "h"
       ],
       [
-        "6",
-        "h"
+        "7",
+        "c"
       ],
       [
-        "J",
-        "s"
+        "4",
+        "d"
       ]
     ],
-    "correct": 3,
+    "correct": 0,
     "choices": [
       {
-        "label": "9 Q",
+        "label": "4 9",
         "cards": [
+          [
+            "4",
+            "s"
+          ],
           [
             "9",
-            "h"
-          ],
-          [
-            "Q",
-            "h"
+            "c"
           ]
         ]
       },
       {
-        "label": "J 8",
-        "cards": [
-          [
-            "J",
-            "d"
-          ],
-          [
-            "8",
-            "s"
-          ]
-        ]
-      },
-      {
-        "label": "3 6",
-        "cards": [
-          [
-            "3",
-            "s"
-          ],
-          [
-            "6",
-            "s"
-          ]
-        ]
-      },
-      {
-        "label": "10 Q",
+        "label": "10 9",
         "cards": [
           [
             "T",
+            "s"
+          ],
+          [
+            "9",
+            "h"
+          ]
+        ]
+      },
+      {
+        "label": "9 5",
+        "cards": [
+          [
+            "9",
+            "s"
+          ],
+          [
+            "5",
+            "c"
+          ]
+        ]
+      },
+      {
+        "label": "9 J",
+        "cards": [
+          [
+            "9",
             "d"
           ],
           [
-            "Q",
+            "J",
             "s"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "9 Q plays similarly, but the correct hand pairs a specific board card that 9 Q doesn't. Look at which hole card ranks actually appear on the board.",
-      "J 8 makes a straight here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "With only one pair, 3 6 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward.",
-      null
+      null,
+      "10 9 is close, but the river lead is the tell. The correct hand picked up more on the river than 10 9 would have.",
+      "9 5 has little reason to lead the river here \u2014 high card can't comfortably go for value after calling two streets.",
+      "9 J is close, but the river lead is the tell. The correct hand picked up more on the river than 9 J would have."
     ],
-    "explanation": "<strong>Answer: 10 Q</strong><br><br>Your opponent flopped two pair and bet all three streets with growing sizing. The consistent pressure \u2014 especially the larger turn bet \u2014 signals a hand strong enough to protect but not quite a monster."
+    "explanation": "<strong>Answer: 4 9</strong><br><br>Your opponent called two streets with nothing but overcards, then the river card paired one of their hole cards. The sudden lead on the river \u2014 after calling twice \u2014 is the tell: they finally hit something and went for value."
   }
 }
