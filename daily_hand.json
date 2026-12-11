@@ -1,118 +1,118 @@
 {
-  "date": "2026-12-10T12:42:31",
+  "date": "2026-12-11T13:23:44",
   "hand": {
     "title": "Daily Hand",
     "events": [
       {
         "icon": "\ud83d\udcb0",
-        "text": "You raised before the cards were dealt. Your opponent called."
+        "text": "<strong>Your cards \u2014 9, 8.</strong> Your opponent raised before the cards were dealt. You called."
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 3, 3, 6. You bet. <strong>Your opponent raised you back.</strong>"
+        "text": "<strong>Flop</strong> \u2014 8, 2, 4. Your opponent bet. <strong>You called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 7. Your opponent bet out. <strong>You called.</strong>"
+        "text": "<strong>Turn</strong> \u2014 3. Your opponent bet again. <strong>You called.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 9. Your opponent <strong>shoved all-in without hesitation.</strong>"
+        "text": "<strong>River</strong> \u2014 7. <strong>Your opponent checked \u2014 then called your bet.</strong>"
       }
     ],
     "yourCards": [
       [
-        "Q",
-        "h"
+        "9",
+        "d"
       ],
       [
-        "A",
-        "s"
+        "8",
+        "d"
       ]
     ],
     "community": [
       [
-        "3",
-        "d"
-      ],
-      [
-        "3",
+        "8",
         "h"
       ],
       [
-        "6",
+        "2",
         "s"
+      ],
+      [
+        "4",
+        "c"
+      ],
+      [
+        "3",
+        "d"
       ],
       [
         "7",
-        "s"
-      ],
-      [
-        "9",
         "d"
       ]
     ],
-    "correct": 2,
+    "correct": 1,
     "choices": [
       {
-        "label": "7 7",
+        "label": "5 5",
         "cards": [
           [
-            "7",
+            "5",
+            "c"
+          ],
+          [
+            "5",
+            "h"
+          ]
+        ]
+      },
+      {
+        "label": "K K",
+        "cards": [
+          [
+            "K",
             "h"
           ],
           [
-            "7",
+            "K",
             "c"
           ]
         ]
       },
       {
-        "label": "A J",
-        "cards": [
-          [
-            "A",
-            "c"
-          ],
-          [
-            "J",
-            "c"
-          ]
-        ]
-      },
-      {
-        "label": "3 4",
+        "label": "3 7",
         "cards": [
           [
             "3",
-            "c"
+            "s"
           ],
           [
-            "4",
-            "c"
+            "7",
+            "s"
           ]
         ]
       },
       {
-        "label": "10 A",
+        "label": "A 9",
         "cards": [
           [
-            "T",
+            "A",
             "s"
           ],
           [
-            "A",
+            "9",
             "h"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "7 7 makes a full house here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "With only one pair, A J wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward.",
+      "5 5 plays similarly, but the correct hand pairs a specific board card that 5 5 doesn't. Look at which hole card ranks actually appear on the board.",
       null,
-      "With only one pair, 10 A wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward."
+      "3 7 makes a two pair here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      "With only high card, A 9 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward."
     ],
-    "explanation": "<strong>Answer: 3 4</strong><br><br>Your opponent flopped three of a kind and raised the flop immediately to build the pot. Sets are too strong to slow-play \u2014 they pushed their advantage on every street."
+    "explanation": "<strong>Answer: K K</strong><br><br>Your opponent had an overpair and bet the flop and turn for value but checked back the river \u2014 a sign they were confident earlier but wanted pot control once the board got scarier."
   }
 }
