@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15T18:01:36",
+  "date": "2026-12-16T10:52:50",
   "hand": {
     "title": "Daily Hand",
     "events": [
@@ -9,21 +9,21 @@
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 6, Jack, 8. You bet. <strong>Your opponent called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 9, King, 5. Your opponent checked. You bet. <strong>Your opponent called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 King. You bet. <strong>Your opponent called again.</strong>"
+        "text": "<strong>Turn</strong> \u2014 10. Both players checked."
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 10. Your opponent <strong>led out with a confident bet.</strong>"
+        "text": "<strong>River</strong> \u2014 3. Your opponent <strong>led out with a bet.</strong>"
       }
     ],
     "yourCards": [
       [
-        "T",
-        "h"
+        "8",
+        "c"
       ],
       [
         "5",
@@ -32,34 +32,34 @@
     ],
     "community": [
       [
-        "6",
-        "d"
-      ],
-      [
-        "J",
-        "h"
-      ],
-      [
-        "8",
-        "h"
+        "9",
+        "s"
       ],
       [
         "K",
         "h"
       ],
       [
+        "5",
+        "d"
+      ],
+      [
         "T",
-        "s"
+        "c"
+      ],
+      [
+        "3",
+        "d"
       ]
     ],
-    "correct": 1,
+    "correct": 3,
     "choices": [
       {
-        "label": "3 K",
+        "label": "A K",
         "cards": [
           [
-            "3",
-            "h"
+            "A",
+            "d"
           ],
           [
             "K",
@@ -68,51 +68,51 @@
         ]
       },
       {
-        "label": "10 5",
-        "cards": [
-          [
-            "T",
-            "c"
-          ],
-          [
-            "5",
-            "s"
-          ]
-        ]
-      },
-      {
-        "label": "7 9",
-        "cards": [
-          [
-            "7",
-            "h"
-          ],
-          [
-            "9",
-            "s"
-          ]
-        ]
-      },
-      {
         "label": "2 4",
         "cards": [
           [
             "2",
-            "s"
+            "c"
           ],
           [
             "4",
+            "h"
+          ]
+        ]
+      },
+      {
+        "label": "6 K",
+        "cards": [
+          [
+            "6",
+            "s"
+          ],
+          [
+            "K",
+            "d"
+          ]
+        ]
+      },
+      {
+        "label": "J 5",
+        "cards": [
+          [
+            "J",
+            "s"
+          ],
+          [
+            "5",
             "c"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "3 K is close, but the river lead is the tell. The correct hand picked up more on the river than 3 K would have.",
-      null,
-      "7 9 makes a straight here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "2 4 has little reason to lead the river here \u2014 high card can't comfortably go for value after calling two streets."
+      "A K plays similarly, but the correct hand pairs a specific board card that A K doesn't. Look at which hole card ranks actually appear on the board.",
+      "With only high card, 2 4 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward.",
+      "6 K plays similarly, but the correct hand pairs a specific board card that 6 K doesn't. Look at which hole card ranks actually appear on the board.",
+      null
     ],
-    "explanation": "<strong>Answer: 10 5</strong><br><br>Your opponent called two streets with nothing but overcards, then the river card paired one of their hole cards. The sudden lead on the river \u2014 after calling twice \u2014 is the tell: they finally hit something and went for value."
+    "explanation": "<strong>Answer: J 5</strong><br><br>Your opponent flopped a pair but played it passively \u2014 calling the flop and checking the turn \u2014 before leading the river to extract thin value. The check-call-check-lead line is a tell for a medium-strength made hand."
   }
 }
