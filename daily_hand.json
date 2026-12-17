@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T10:52:50",
+  "date": "2026-12-17T04:26:58",
   "hand": {
     "title": "Daily Hand",
     "events": [
@@ -9,110 +9,110 @@
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 9, King, 5. Your opponent checked. You bet. <strong>Your opponent called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 10, 9, 4. You bet. <strong>Your opponent called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 10. Both players checked."
+        "text": "<strong>Turn</strong> \u2014 9. You checked. <strong>Your opponent bet \u2014 bigger than expected.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 3. Your opponent <strong>led out with a bet.</strong>"
+        "text": "<strong>River</strong> \u2014 2. Your opponent <strong>fired again for value.</strong>"
       }
     ],
     "yourCards": [
       [
-        "8",
+        "2",
         "c"
       ],
       [
-        "5",
+        "8",
         "h"
       ]
     ],
     "community": [
       [
+        "T",
+        "d"
+      ],
+      [
         "9",
         "s"
       ],
       [
-        "K",
+        "4",
         "h"
       ],
       [
-        "5",
-        "d"
-      ],
-      [
-        "T",
+        "9",
         "c"
       ],
       [
-        "3",
-        "d"
+        "2",
+        "h"
       ]
     ],
-    "correct": 3,
+    "correct": 2,
     "choices": [
       {
-        "label": "A K",
+        "label": "8 4",
         "cards": [
           [
-            "A",
+            "8",
             "d"
           ],
           [
-            "K",
+            "4",
             "c"
           ]
         ]
       },
       {
-        "label": "2 4",
+        "label": "K 9",
         "cards": [
           [
-            "2",
-            "c"
+            "K",
+            "h"
           ],
           [
-            "4",
+            "9",
             "h"
           ]
         ]
       },
       {
-        "label": "6 K",
+        "label": "7 7",
         "cards": [
           [
-            "6",
-            "s"
+            "7",
+            "h"
           ],
           [
-            "K",
-            "d"
+            "7",
+            "c"
           ]
         ]
       },
       {
-        "label": "J 5",
+        "label": "Q A",
         "cards": [
           [
-            "J",
+            "Q",
             "s"
           ],
           [
-            "5",
+            "A",
             "c"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "A K plays similarly, but the correct hand pairs a specific board card that A K doesn't. Look at which hole card ranks actually appear on the board.",
-      "With only high card, 2 4 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward.",
-      "6 K plays similarly, but the correct hand pairs a specific board card that 6 K doesn't. Look at which hole card ranks actually appear on the board.",
-      null
+      "8 4 has similar strength, but look at when the aggression shifted \u2014 the turn card connects with the correct hand in a way it doesn't connect with 8 4.",
+      "K 9 makes a three of a kind here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      null,
+      "Q A doesn't benefit from the turn card the way the correct hand does. A player holding only one pair wouldn't have the confidence to raise on that street."
     ],
-    "explanation": "<strong>Answer: J 5</strong><br><br>Your opponent flopped a pair but played it passively \u2014 calling the flop and checking the turn \u2014 before leading the river to extract thin value. The check-call-check-lead line is a tell for a medium-strength made hand."
+    "explanation": "<strong>Answer: 7 7</strong><br><br>Your opponent called the flop with one pair, then picked up two pair on the turn. The sudden aggression on the turn \u2014 after passivity on the flop \u2014 is the tell: they improved and immediately started building the pot."
   }
 }
