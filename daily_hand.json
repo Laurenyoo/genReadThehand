@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-27T03:59:59",
+  "date": "2026-12-28T04:29:36",
   "hand": {
     "title": "Daily Hand",
     "events": [
       {
         "icon": "\ud83d\udcb0",
-        "text": "You raised before the cards were dealt. Your opponent called."
+        "text": "<strong>Your cards \u2014 8, 2.</strong> You raised before the cards were dealt. Your opponent called."
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 10, Jack, Jack. You bet. <strong>Your opponent raised you back.</strong>"
+        "text": "<strong>Flop</strong> \u2014 8, Jack, 9. You bet. <strong>Your opponent just called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 Jack. Your opponent bet out. <strong>You called.</strong>"
+        "text": "<strong>Turn</strong> \u2014 Jack. You bet again. <strong>Your opponent raised you.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 King. Your opponent <strong>shoved all-in without hesitation.</strong>"
+        "text": "<strong>River</strong> \u2014 Jack. Your opponent <strong>moved all-in.</strong>"
       }
     ],
     "yourCards": [
       [
-        "A",
+        "8",
         "c"
       ],
       [
-        "9",
-        "h"
+        "2",
+        "s"
       ]
     ],
     "community": [
       [
-        "T",
-        "c"
+        "8",
+        "d"
       ],
       [
         "J",
         "d"
       ],
       [
-        "J",
+        "9",
         "s"
       ],
       [
@@ -48,71 +48,71 @@
         "c"
       ],
       [
-        "K",
+        "J",
         "h"
       ]
     ],
-    "correct": 2,
+    "correct": 1,
     "choices": [
       {
-        "label": "7 2",
+        "label": "A A",
         "cards": [
           [
-            "7",
+            "A",
             "h"
           ],
           [
-            "2",
-            "h"
-          ]
-        ]
-      },
-      {
-        "label": "10 5",
-        "cards": [
-          [
-            "T",
-            "d"
-          ],
-          [
-            "5",
-            "d"
-          ]
-        ]
-      },
-      {
-        "label": "3 Q",
-        "cards": [
-          [
-            "3",
-            "s"
-          ],
-          [
-            "Q",
+            "A",
             "c"
           ]
         ]
       },
       {
-        "label": "6 10",
+        "label": "K 8",
         "cards": [
           [
-            "6",
+            "K",
             "s"
           ],
           [
+            "8",
+            "s"
+          ]
+        ]
+      },
+      {
+        "label": "10 7",
+        "cards": [
+          [
             "T",
             "s"
+          ],
+          [
+            "7",
+            "c"
+          ]
+        ]
+      },
+      {
+        "label": "2 6",
+        "cards": [
+          [
+            "2",
+            "h"
+          ],
+          [
+            "6",
+            "c"
           ]
         ]
       }
     ],
     "wrongReasons": [
-      "7 2 has similar strength, but look at when the aggression shifted \u2014 the turn card connects with the correct hand in a way it doesn't connect with 7 2.",
-      "10 5 makes a full house here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
+      "A A has similar strength, but look at when the aggression shifted \u2014 the turn card connects with the correct hand in a way it doesn't connect with A A.",
       null,
-      "6 10 makes a full house here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker."
+      "10 7 doesn't benefit from the turn card the way the correct hand does. A player holding only straight wouldn't have the confidence to raise on that street.",
+      "2 6 doesn't benefit from the turn card the way the correct hand does. A player holding only three of a kind wouldn't have the confidence to raise on that street."
     ],
-    "explanation": "<strong>Answer: 3 Q</strong><br><br>Your opponent flopped three of a kind and raised the flop immediately to build the pot. Sets are too strong to slow-play \u2014 they pushed their advantage on every street."
+    "explanation": "<strong>Answer: K 8</strong><br><br>Your opponent flopped a full house and slow-played the flop, calling to disguise their strength. Once the pot was big enough they raised the turn and shoved the river \u2014 a classic trap with a monster hand."
   }
 }
