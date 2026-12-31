@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-30T04:44:02",
+  "date": "2026-12-31T04:49:47",
   "hand": {
     "title": "Daily Hand",
     "events": [
       {
         "icon": "\ud83d\udcb0",
-        "text": "<strong>Your cards \u2014 10, 3.</strong> Your opponent raised before the cards were dealt. You called."
+        "text": "<strong>Your cards \u2014 7, K.</strong> Your opponent called your raise before the cards were dealt."
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Flop</strong> \u2014 5, 4, 2. Your opponent bet. <strong>You called.</strong>"
+        "text": "<strong>Flop</strong> \u2014 8, 3, 4. You bet. <strong>Your opponent called.</strong>"
       },
       {
         "icon": "\ud83c\udccf",
-        "text": "<strong>Turn</strong> \u2014 Ace. Your opponent bet again. <strong>You called.</strong>"
+        "text": "<strong>Turn</strong> \u2014 Ace. You checked. <strong>Your opponent bet.</strong>"
       },
       {
         "icon": "\ud83c\udf0a",
-        "text": "<strong>River</strong> \u2014 7. <strong>Your opponent checked \u2014 then called your bet.</strong>"
+        "text": "<strong>River</strong> \u2014 8. Your opponent <strong>bet large \u2014 about the size of the pot.</strong>"
       }
     ],
     "yourCards": [
       [
-        "T",
-        "c"
+        "7",
+        "s"
       ],
       [
-        "3",
-        "c"
+        "K",
+        "s"
       ]
     ],
     "community": [
       [
-        "5",
+        "8",
+        "s"
+      ],
+      [
+        "3",
         "c"
       ],
       [
         "4",
-        "s"
-      ],
-      [
-        "2",
-        "h"
+        "c"
       ],
       [
         "A",
-        "h"
+        "c"
       ],
       [
-        "7",
-        "h"
+        "8",
+        "c"
       ]
     ],
-    "correct": 0,
+    "correct": 2,
     "choices": [
       {
-        "label": "K K",
+        "label": "J 2",
         "cards": [
           [
-            "K",
-            "h"
+            "J",
+            "s"
           ],
           [
-            "K",
-            "d"
+            "2",
+            "c"
           ]
         ]
       },
       {
-        "label": "Q 4",
+        "label": "7 4",
         "cards": [
           [
-            "Q",
-            "s"
+            "7",
+            "h"
           ],
           [
             "4",
@@ -81,38 +81,38 @@
         ]
       },
       {
-        "label": "3 8",
+        "label": "K 9",
         "cards": [
           [
-            "3",
-            "h"
+            "K",
+            "d"
           ],
           [
-            "8",
-            "d"
+            "9",
+            "c"
           ]
         ]
       },
       {
-        "label": "10 9",
+        "label": "J 2",
         "cards": [
           [
-            "T",
+            "J",
             "h"
           ],
           [
-            "9",
-            "s"
+            "2",
+            "h"
           ]
         ]
       }
     ],
     "wrongReasons": [
+      "J 2 is close, but the river lead is the tell. The correct hand picked up more on the river than J 2 would have.",
+      "7 4 has little reason to lead the river here \u2014 two pair can't comfortably go for value after calling two streets.",
       null,
-      "Q 4 plays similarly, but the correct hand pairs a specific board card that Q 4 doesn't. Look at which hole card ranks actually appear on the board.",
-      "3 8 makes a straight here \u2014 a hand that strong would have raised earlier and pushed harder for maximum value. The measured sizing in this hand points to something weaker.",
-      "With only high card, 10 9 wouldn't commit chips across multiple streets. This betting line requires a genuinely made hand from the flop onward."
+      "J 2 has little reason to lead the river here \u2014 one pair can't comfortably go for value after calling two streets."
     ],
-    "explanation": "<strong>Answer: K K</strong><br><br>Your opponent had an overpair and bet the flop and turn for value but checked back the river \u2014 a sign they were confident earlier but wanted pot control once the board got scarier."
+    "explanation": "<strong>Answer: K 9</strong><br><br>Your opponent was drawing to a flush and called the flop to keep their options open. Once they hit, they bet the turn and river for value \u2014 growing aggression on later streets is a hallmark of a completed draw."
   }
 }
